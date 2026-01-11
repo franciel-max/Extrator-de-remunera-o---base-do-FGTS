@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Extrator de Remuneração FGTS",
+  "description": "Uma aplicação para extrair dados de remuneração de extratos de FGTS em PDF e gerar um arquivo CSV.",
+  "requestFramePermissions": []
+}
